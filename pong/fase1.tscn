@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://b7hptoro5moef"]
+
+[ext_resource type="Texture2D" uid="uid://cjiewqnfykd6o" path="res://assets/table.png" id="1_7yfwc"]
+[ext_resource type="Texture2D" uid="uid://bxcxcqhwp5hwk" path="res://assets/bat00.png" id="2_88pbf"]
+[ext_resource type="Script" uid="uid://ck3sxvlqu3n01" path="res://character_body_2d.gd" id="2_d1rx8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gf4dm"]
+size = Vector2(14, 112)
+
+[node name="Node2D" type="Node2D" unique_id=1774347945]
+
+[node name="Table" type="Sprite2D" parent="." unique_id=944738872]
+position = Vector2(578, 324)
+scale = Vector2(1.4377126, 1.3392007)
+texture = ExtResource("1_7yfwc")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1052423118]
+position = Vector2(73, 130)
+up_direction = Vector2(1, -0.00019178083)
+script = ExtResource("2_d1rx8")
+
+[node name="Bat00" type="Sprite2D" parent="CharacterBody2D" unique_id=158218317]
+texture = ExtResource("2_88pbf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1788958552]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_gf4dm")
